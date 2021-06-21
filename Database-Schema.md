@@ -52,3 +52,29 @@
 * `hostId` references `users` table
 * `groupId` references `groups` table
 * `venueId` references `venues` table
+
+## `rsvps`
+
+| column name  | data type  | details                   |
+|--------------|------------|---------------------------|
+| id           | integer    | not null, primary key     |
+| userId       | integer    | not null                  |
+| eventId      | integer    | not null                  |
+| createdAt    | timestamp  | not null                  |
+| updatedAt    | timestamp  | not null                  |
+
+* `userId` references `users` table
+* `eventId` references `events` table
+
+## `venues`
+
+| column name  | data type  | details                   |
+|--------------|------------|---------------------------|
+| id           | integer    | not null, primary key     |
+| name         | string     | not null                  |
+| address      | string     | not null                  |
+| city         | string     | not null                  |
+| state        | string     | not null                  |
+| zipCode      | integer    | not null                  |
+| createdAt    | timestamp  | not null                  |
+| updatedAt    | timestamp  | not null                  |
