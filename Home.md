@@ -1,1 +1,1 @@
-Welcome to the dodge-time wiki!
+Welcome to the DodgeTime wiki!
