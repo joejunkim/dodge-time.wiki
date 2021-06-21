@@ -32,3 +32,23 @@
 
 * `userId` references `users` table
 * `groupId` references `groups` table
+
+## `events`
+
+| column name  | data type  | details                   |
+|--------------|------------|---------------------------|
+| id           | integer    | not null, primary key     |
+| name         | string     | not null, unique          |
+| type         | string     | not null                  |
+| date         | date       | not null                  |
+| capacity     | integer    | not null                  |
+| description  | string     | not null                  |
+| hostId       | integer    | not null                  |
+| groupId      | integer    | not null                  |
+| venueId      | integer    | not null                  |
+| createdAt    | timestamp  | not null                  |
+| updatedAt    | timestamp  | not null                  |
+
+* `hostId` references `users` table
+* `groupId` references `groups` table
+* `venueId` references `venues` table
