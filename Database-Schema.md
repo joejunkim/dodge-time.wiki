@@ -1,3 +1,7 @@
+** DB Diagram
+
+* https://dbdiagram.io/d/60d015d40c1ff875fcd5af94
+
 ## `users`
 
 | column name  | data type  | details                   |
