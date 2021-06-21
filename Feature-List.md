@@ -18,7 +18,11 @@ DodgeTime, a MeetUp clone, is a website for users to keep create and join dodgeb
 * Logged in users can view and sort a list of events they have RSVP'd to
 * Logged out users can view an event's details, but cannot RSVP or interact
 
-## 4. Comments (BONUS)
+## 4. Venues
+* Logged in users can add a new venue
+* Logged in users can view and sort a list of venues based on location and capacity
+
+## 5. Comments (BONUS)
 * Logged in users can add comments to a group page
 * Logged in users can add comments to an event page
 * Logged in users can edit and delete their own comments.
