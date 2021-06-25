@@ -18,6 +18,7 @@
 | column name  | data type  | details                   |
 |--------------|------------|---------------------------|
 | id           | integer    | not null, primary key     |
+| ownerId      | integer    | not null                  |
 | name         | string     | not null, unique          |
 | type         | string     | not null                  |
 | description  | string     | not null                  |
